@@ -1,0 +1,56 @@
+body {
+  background-image: url(images/trainstation.jpg);
+  background-position: center;
+}
+
+.cover {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  background: white;
+  opacity: 0.7;
+}
+.mainHeading {
+  font-size: 50px;
+  border: 30px solid rgb(25, 37, 26);
+  color: black;
+}
+h1 {
+  color: rgb(230, 7, 7);
+}
+button {
+  width: 130px;
+  height: 40px;
+}
+
+#save-btn {
+  background: rgb(226, 84, 84);
+
+  border: solid rgb(180, 80, 80);
+  border-radius: 4px;
+  font-size: medium;
+}
+
+#save-btn:hover {
+  background: rgb(209, 5, 15);
+  border: solid rgb(10, 10, 10);
+  transition: 300ms ease-in-out;
+}
+
+#increment-btn {
+  background: rgb(67, 168, 67);
+  border: solid rgb(52, 114, 56);
+  border-radius: 4px;
+  max-width: 150px;
+  font-size: medium;
+}
+
+#increment-btn:hover {
+  background: rgb(2, 124, 2);
+  border: solid rgb(10, 10, 10);
+  transition: 300ms ease-in-out;
+}
+#save-el {
+  font-size: medium;
+  font-weight: bold;
+}
